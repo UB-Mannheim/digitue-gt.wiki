@@ -1,0 +1,22 @@
+Welcome to the digitue-gt wiki!
+
+## Getting the data for OCR
+
+These command lines can be used to get the list of books and journals in a collection (here: `theo`) of UB Tübingen:
+
+```
+curl -sS http://idb.ub.uni-tuebingen.de/digitue/theo|grep a.href=..opendigi|sed s/.*opendigi.//|sed 's/.>//' | tee monographien
+grep a.href...digitue/theo.... theo | grep -v html | sed s/.*theo.// | sed 's/.>//' | tee zeitschriften
+for zeitschrift in $(cat zeitschriften); do curl -sS http://idb.ub.uni-tuebingen.de/opendigi/$zeitschrift|grep a.href=..opendigi.*span|grep -v pdf|sed s/.*opendigi.//|sed 's/.>.*//'; done|tee ausgaben
+```
+
+With that lists it is easy to get all METS files:
+```
+for i in $(cat monographien); do dir=Monographien/$i; mkdir -pv $dir; (cd $dir; wget http://idb.ub.uni-tuebingen.de/opendigi/$i/mets); done
+for i in $(cat ausgaben); do dir=Zeitschriften/$i; mkdir -pv $dir; (cd $dir; wget http://idb.ub.uni-tuebingen.de/opendigi/$i/mets); done
+```
+
+The METS files can be used to get the list of images (here: only for books) and to download them as JPEG files:
+```
+for i in $(cat monographien); do dir=Monographien/$i; mkdir -pv $dir; echo $i; (cd $dir; n=1; while test $n -le 999; do file=$(printf %s_%05u.jpg $i $n); url=$(printf http://idb.ub.uni-tuebingen.de/opendigi/image/%s/%s_%05u.jp2/full/full/0/default.jpg $i $i $n); (test -f $file && echo $file exists) || (grep -q ${file/jpg/jp2} mets && echo $file && curl -sS -o $file $url) || break; n=$(expr $n + 1); done); done
+```
