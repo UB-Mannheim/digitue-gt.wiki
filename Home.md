@@ -1,6 +1,6 @@
 Welcome to the digitue-gt wiki!
 
-## Getting the data for OCR
+## Getting the data for text recognition (OCR)
 
 These command lines can be used to get the list of books and journals in a collection (here: `theo`) of UB Tübingen:
 
@@ -28,3 +28,15 @@ for i in $(cat monographien); do dir=Monographien/$i; mkdir -pv $dir; echo $i; (
 # Get images which have 5 digits for the image number.
 for i in $(cat monographien); do dir=Monographien/$i; mkdir -pv $dir; echo $i; (cd $dir; n=1; while test $n -le 999; do file=$(printf %s_%05u.jpg $i $n); url=$(printf http://idb.ub.uni-tuebingen.de/opendigi/image/%s/%s_%05u.jp2/full/full/0/default.jpg $i $i $n); (test -f $file && echo $file exists) || (grep -q ${file/jpg/jp2} mets && echo $file && curl -sS -o $file $url) || break; n=$(expr $n + 1); done); done
 ```
+
+## Running text recognition
+
+The text recognition uses `kraken` with the _reichsanzeiger_ model from UB Mannheim:
+```
+# Create ALTO files for all page images.
+kraken -a -I */*.jpg -o .xml segment -bl ocr -m reichsanzeiger.mlmodel
+```
+The creates ALTO files contain not only the detected words with coordinates and recognition confidence values,
+but also the glyphs with their corresponding information.
+The word and glyph confidences can be used to detect problematic OCR results.
+The DFG viewer does not need the glyph level, so that rather large data part can be removed in an additional step.
