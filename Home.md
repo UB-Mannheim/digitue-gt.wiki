@@ -34,7 +34,7 @@ for i in $(cat monographien); do dir=Monographien/$i; mkdir -pv $dir; echo $i; (
 The text recognition uses `kraken` with the _reichsanzeiger_ model from UB Mannheim:
 ```
 # Create ALTO files for all page images.
-kraken -a -I */*.jpg -o .xml segment -bl ocr -m reichsanzeiger.mlmodel
+kraken -a -I "*/*.jpg" -o .xml segment -bl ocr -m reichsanzeiger.mlmodel
 ```
 The creates ALTO files contain not only the detected words with coordinates and recognition confidence values,
 but also the glyphs with their corresponding information.
