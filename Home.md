@@ -20,9 +20,9 @@ These command lines can be used to get the list of books and journals in a colle
 
 ```
 # Get list of books.
-curl -sS http://idb.ub.uni-tuebingen.de/digitue/theo|grep a.href=..opendigi|sed s/.*opendigi.//|sed 's/.>//' | tee monographien
+curl -sS http://idb.ub.uni-tuebingen.de/digitue/theo | grep a.href=..opendigi | sed s/.*opendigi.// | sed 's/.>//' | tee monographien
 # Get list of journals.
-grep a.href...digitue/theo.... theo | grep -v html | sed s/.*theo.// | sed 's/.>//' | tee zeitschriften
+curl -sS http://idb.ub.uni-tuebingen.de/digitue/theo | grep a.href...digitue/theo.... | grep -v html | sed s/.*theo.// | sed 's/.>//' | tee zeitschriften
 # Get list of journal issues.
 for zeitschrift in $(cat zeitschriften); do curl -sS http://idb.ub.uni-tuebingen.de/opendigi/$zeitschrift|grep a.href=..opendigi.*span|grep -v pdf|sed s/.*opendigi.//|sed 's/.>.*//'; done|tee ausgaben
 ```
