@@ -1,5 +1,19 @@
 Welcome to the digitue-gt wiki!
 
+## Preparing the environment for text recognition
+
+The following instructions assume that a Linux or similar (MacOS is also fine) environment is available.
+WSL on Windows 10/11 can also be used.
+
+Some basic programs like `curl` and `python3` should be installed first.
+The OCR software `kraken` is installed in a virtual Python3 environment which must be activated for running text recognition:
+```
+python3 -m venv venv
+source venv/bin/activate
+pip install -U pip setuptools
+```
+
+
 ## Getting the data for text recognition (OCR)
 
 These command lines can be used to get the list of books and journals in a collection (here: `theo`) of UB Tübingen:
@@ -31,7 +45,13 @@ for i in $(cat monographien); do dir=Monographien/$i; mkdir -pv $dir; echo $i; (
 
 ## Running text recognition
 
-The text recognition uses `kraken` with the _reichsanzeiger_ model from UB Mannheim:
+The text recognition uses `kraken` with the _reichsanzeiger_  model from UB Mannheim.
+Get and install that model once before running OCR.
+```
+# Get and install model file.
+curl -o ~/.config/kraken/reichsanzeiger.mlmodel https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/reichsanzeiger-gt/reichsanzeiger_23.mlmodel
+```
+Then run the OCR on selected images:
 ```
 # Create ALTO files for all page images.
 kraken -a -I "*/*.jpg" -o .xml segment -bl ocr -m reichsanzeiger.mlmodel
