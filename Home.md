@@ -36,7 +36,7 @@ The text recognition uses `kraken` with the _reichsanzeiger_ model from UB Mannh
 # Create ALTO files for all page images.
 kraken -a -I "*/*.jpg" -o .xml segment -bl ocr -m reichsanzeiger.mlmodel
 ```
-The creates ALTO files contain not only the detected words with coordinates and recognition confidence values,
+The created ALTO files contain not only the detected words with coordinates and recognition confidence values,
 but also the glyphs with their corresponding information.
 The word and glyph confidences can be used to detect problematic OCR results.
 The DFG viewer does not need the glyph level, so that rather large data part can be removed in an additional step.
