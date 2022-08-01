@@ -48,7 +48,7 @@ for i in $(cat monographien); do dir=Monographien/$i; mkdir -pv $dir; echo $i; (
 The text recognition uses `kraken` with the _reichsanzeiger_  model from UB Mannheim.
 Get and install that model once before running OCR.
 ```
-# Get and install model file.
+# Get and install model file. Up to now, model 23 is the best one, so get that.
 curl -o ~/.config/kraken/reichsanzeiger.mlmodel https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/reichsanzeiger-gt/reichsanzeiger_23.mlmodel
 ```
 Then run the OCR on selected images:
