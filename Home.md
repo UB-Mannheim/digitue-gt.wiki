@@ -3,6 +3,7 @@ Welcome to the digitue-gt wiki!
 ## TODO
 Open tasks / issues:
 * Not all image filenames use the pattern `*_nnnn.jp2` or `*_nnnnn.jp2` with `nnnn` or `nnnnnn` being the page number (4 or 5 digits with leading 0). Some add a `a`, `b` and maybe other characters after the page number. Those cases which occur in 6 books and 227 journal issues are currently not handled, so OCR is missing for such pages.
+* Integrate ALTO results into environment at UB Tübingen and show the OCR in http://idb.ub.uni-tuebingen.de/digitue/.
  
 ## Preparing the environment for text recognition
 
