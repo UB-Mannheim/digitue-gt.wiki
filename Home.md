@@ -82,3 +82,5 @@ The DFG viewer does not need the glyph level, so that rather large data part can
 * [dzcw_1850](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1850.xml)
 * [dzcw_1851](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1851.xml)
 * [dzcw_1852](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1852.xml)
+* [dzcw_1853](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1853.xml)
+* [dzcw_1854](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1854.xml)
