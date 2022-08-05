@@ -112,6 +112,8 @@ The DFG viewer does not need the glyph level, so that rather large data part can
 * [moehler1834](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fmoehler1834.xml) (1834) – Fraktur
 
 #### Zeitschriften
+* [artl_005](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fartl_005.xml) – Fraktur
+* [artl_066](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fartl_066.xml)
 * [dzcw_1850](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1850.xml)
 * [dzcw_1851](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1851.xml)
 * [dzcw_1852](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1852.xml)
@@ -124,6 +126,11 @@ The DFG viewer does not need the glyph level, so that rather large data part can
 * [dzcw_1859](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1859.xml)
 * [dzcw_1860](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1860.xml)
 * [dzcw_1861](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fdzcw_1861.xml)
+* [kath_1823_009](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fkath_1823_009.xml) – Fraktur
+* [kath_1841_080](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fkath_1841_080.xml)
+* [zpk_1852_24](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fzpk_1852_24.xml) – Fraktur
+* [zpk_1872_64](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fzpk_1872_64.xml)
+* [zpk_1875_70](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fzpk_1875_70.xml)
 
 ### DigiTue
 * [Bd231_qt_1](https://dfg-viewer.bib.uni-mannheim.de/index.php?id=2&tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F%7Estweil%2Fdigitue%2FMETS%2FBd231_qt_1.xml)
