@@ -121,7 +121,10 @@ The DFG viewer does not need the glyph level, so that rather large data part can
 * [steudel1814](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fsteudel1814.xml) – Fraktur
 * [steudel1823](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fsteudel1823.xml) – historische Antiqua
 * [steudel1831](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fsteudel1831.xml) – Fraktur
+* [steudel1832](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fsteudel1832.xml) – Fraktur
 * [steudel1837](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fsteudel1837.xml) – Fraktur
+* [storr1803](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fstorr1803.xml) – Fraktur
+* [strauss1839](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fstrauss1839.xml) – Fraktur
 
 #### Zeitschriften
 * [agtck_1833_04](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fagtck_1833_04.xml) – Fraktur
