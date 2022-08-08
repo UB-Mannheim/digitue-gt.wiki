@@ -125,6 +125,10 @@ The DFG viewer does not need the glyph level, so that rather large data part can
 * [steudel1837](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fsteudel1837.xml) – Fraktur
 * [storr1803](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fstorr1803.xml) – Fraktur
 * [strauss1839](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fstrauss1839.xml) – Fraktur
+* [strauss1848](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fstrauss1848.xml) – Fraktur
+* [walz_1976](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fwalz_1976.xml) – Schreibmaschine, **Nachtraining sinnvoll**
+* [weiysaecker1877](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fweiysaecker1877.xml) – kursiv, **Nachtraining sinnvoll**
+* [zeller1880](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fzeller1880.xml) – Fraktur
 
 #### Zeitschriften
 * [agtck_1833_04](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fagtck_1833_04.xml) – Fraktur
