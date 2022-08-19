@@ -179,9 +179,9 @@ The DFG viewer does not need the glyph level, so that rather large data part can
 * [thlz_011_1886](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fthlz_011_1886.xml)
 * [thlz_012_1887](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fthlz_012_1887.xml)
 * [thq_1819](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fthq_1819.xml) – Fraktur
-* [thstkr_1828](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fthstkr_1828.xml) – fehlt noch
-* [tzth_1828_01](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Ftzth_1828_01.xml) – fehlt noch
-* [tzw_1813_01](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Ftzw_1813_01.xml) – fehlt noch
+* [thstkr_1828](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fthstkr_1828.xml) – Fraktur
+* [tzth_1828_01](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Ftzth_1828_01.xml) – Antiqua
+* [tzw_1813_01](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Ftzw_1813_01.xml) – Fraktur
 * [zlthk_1840](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fzlthk_1840.xml) – Antiqua
 * [zpk_1844_07](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fzpk_1844_07.xml) – Fraktur
 * [zpk_1844_08](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMETS%2Fzpk_1844_08.xml)
