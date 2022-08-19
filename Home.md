@@ -72,6 +72,9 @@ The DFG viewer does not need the glyph level, so that rather large data part can
 * [MDOG_1898_000](https://dfg-viewer.bib.uni-mannheim.de/index.php?id=2&tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F%7Estweil%2Fdigitue%2FMETS%2FMDOG_1898_000.xml) – Antiqua
 * [MDOG_1968_100](https://dfg-viewer.bib.uni-mannheim.de/index.php?id=2&tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F%7Estweil%2Fdigitue%2FMETS%2FMDOG_1968_100.xml) – Antiqua
 
+### DigiKrimdok
+* [pic_01](https://dfg-viewer.bib.uni-mannheim.de/index.php?id=2&tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F%7Estweil%2Fdigitue%2FMETS%2Fpic_01.xml) – historische Antiqua, teilweise kursiv, italienisch, s/w, **Nachtraining sinnvoll**
+
 ### DigiTheo
 #### Monographien
 * [andlaw1863](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fdigitue%2Ftheo%2FMonographien%2FMETS%2Fm.text%2Fandlaw1863.xml)
