@@ -64,6 +64,9 @@ curl -o ~/.config/kraken/reichsanzeiger.mlmodel https://ub-backup.bib.uni-mannhe
 ```
 Then run the OCR on selected images:
 ```
+# Don't use multithreading. It wastes a lot of CPU resources and does not produce the OCR much faster.
+export OMP_NUM_THREADS=1
+
 # Create ALTO files for all page images.
 kraken -a -I "*/*.jpg" -o .xml segment -bl ocr -m reichsanzeiger.mlmodel
 ```
@@ -71,6 +74,13 @@ The created ALTO files contain not only the detected words with coordinates and 
 but also the glyphs with their corresponding information.
 The word and glyph confidences can be used to detect problematic OCR results.
 The DFG viewer does not need the glyph level, so that rather large data part can be removed in an additional step.
+
+For maximum throughput it is possible to run one `kraken` process per CPU core (or two if hyperthreading is supported).
+OCR production for _DigiTheo_ used up to 32 threads on one server and up to 44 threads on another server.
+Parts of the production also used GPU resources, but it was not possible to run more than 5 `kraken` processes on a GPU with 24 GB RAM.
+The GPU is only used for small parts of the OCR process and does not improve the performance.
+Therefore using the GPU was stopped after some days,
+and the best performance was achieved using single threaded CPU based `kraken` processes only.
 
 ## Results (examples)
 ### DigiAltori
