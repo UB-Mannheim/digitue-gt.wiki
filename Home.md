@@ -56,19 +56,27 @@ for i in $(cat monographien); do dir=Monographien/$i; mkdir -pv $dir; echo $i; (
 
 ## Running text recognition
 
-The text recognition uses `kraken` with the _reichsanzeiger_  model from UB Mannheim.
+The text recognition initially used `kraken` with the _reichsanzeiger_  model from UB Mannheim.
 Get and install that model once before running OCR.
 ```
 # Get and install model file. Up to now, model 23 is the best one, so get that.
 curl -o ~/.config/kraken/reichsanzeiger.mlmodel https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/reichsanzeiger-gt/reichsanzeiger_23.mlmodel
 ```
+
+As some OCR results with italic text showed high error rates,
+the model was later replaced by a new model which had been improved by additional training.
+```
+# Get and install improved model file.
+curl -o ~/.config/kraken/digitue_best.mlmodel https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/digitue-gt/digitue_best.mlmodel
+```
+
 Then run the OCR on selected images:
 ```
 # Don't use multithreading. It wastes a lot of CPU resources and does not produce the OCR much faster.
 export OMP_NUM_THREADS=1
 
 # Create ALTO files for all page images.
-kraken -a -I "*/*.jpg" -o .xml segment -bl ocr -m reichsanzeiger.mlmodel
+kraken -a -I "*/*.jpg" -o .xml segment -bl ocr -m digitue_best.mlmodel
 ```
 The created ALTO files contain not only the detected words with coordinates and recognition confidence values,
 but also the glyphs with their corresponding information.
