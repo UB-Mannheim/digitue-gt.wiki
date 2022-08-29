@@ -77,10 +77,15 @@ The DFG viewer does not need the glyph level, so that rather large data part can
 
 For maximum throughput it is possible to run one `kraken` process per CPU core (or two if hyperthreading is supported).
 OCR production for _DigiTheo_ used up to 32 threads on one server and up to 44 threads on another server.
+
+![OCR progress over time](https://pbs.twimg.com/media/FbRljzBXoAEFTm5?format=png)
+
 Parts of the production also used GPU resources, but it was not possible to run more than 5 `kraken` processes on a GPU with 24 GB RAM.
 The GPU is only used for small parts of the OCR process and does not improve the performance.
 Therefore using the GPU was stopped after some days,
 and the best performance was achieved using single threaded CPU based `kraken` processes only.
+
+![kraken process view](https://pbs.twimg.com/media/FbRt0vCWAAkN7Xo?format=png)
 
 ## Results (examples)
 ### DigiAltori
