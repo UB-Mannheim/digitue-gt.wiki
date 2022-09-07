@@ -95,6 +95,19 @@ and the best performance was achieved using single threaded CPU based `kraken` p
 
 ![kraken process view](https://pbs.twimg.com/media/FbRt0vCWAAkN7Xo?format=png)
 
+## Cleaning the results
+
+The model which was used for kraken OCR is able to recognize the unicode _COMBINING LATIN SMALL LETTER E_.
+Normally that combining character should only be used for German umlauts, which means it should only occur after A, O, U, a, o, u.
+To find other occurrences in the ALTO results, this command can be executed:
+
+    find * -name "*.xml"|xargs grep  ͤ|grep -v -E "Aͤ|Oͤ|Uͤ|aͤ|oͤ|uͤ"|grep -v 'CONTENT="ͤ"'
+
+Especially the combination of a normal umlaut and _COMBINING LATIN SMALL LETTER E_ occurs rather often and can be fixed with a simple replacement:
+
+    find * -name "*.xml"|xargs grep -l -E "Äͤ|Öͤ|Üͤ|äͤ|öͤ|üͤ"|xargs perl -pi -e 's/Äͤ/Aͤ/g; s/Öͤ/Oͤ/g; s/Üͤ/Uͤ/g; s/äͤ/aͤ/g; s/öͤ/oͤ/g; s/üͤ/uͤ/g'
+
+
 ## Results (examples)
 ### DigiAltori
 * [MDOG_1898_000](https://dfg-viewer.bib.uni-mannheim.de/index.php?id=2&tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F%7Estweil%2Fdigitue%2FMETS%2FMDOG_1898_000.xml) – Antiqua
