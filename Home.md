@@ -107,6 +107,8 @@ Especially the combination of a normal umlaut and _COMBINING LATIN SMALL LETTER 
 
     find * -name "*.xml"|xargs grep -l -E "Äͤ|Öͤ|Üͤ|äͤ|öͤ|üͤ"|xargs perl -pi -e 's/Äͤ/Aͤ/g; s/Öͤ/Oͤ/g; s/Üͤ/Uͤ/g; s/äͤ/aͤ/g; s/öͤ/oͤ/g; s/üͤ/uͤ/g'
 
+After that there still remain unexpected _COMBINING LATIN SMALL LETTER E_, for example "Biſchdͤffe", "Auflbͤſungen" or "hebrdͤiſch".
+These can be fixed separately or simply be ignored as their number is relatively small.
 
 ## Results (examples)
 ### DigiAltori
