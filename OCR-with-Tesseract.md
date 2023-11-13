@@ -6,7 +6,7 @@ This is a simple and very fast method to create OCR for the [digital collections
 
 Here OCR is created for a German book from 1556, _Wahrhafftig Historia unnd beschreibung einer Landtschafft der Wilden, Nacketen, Grimmigen Menschfresser Leuthen in der Newen welt America gelegen_ (https://opendigi.ub.uni-tuebingen.de/opendigi/FoXXVIII9_qt). It produces ALTO XML files (compatible with DFG viewer) and a TEI file (suitable for [OpenDigi](https://opendigi.ub.uni-tuebingen.de/digitue)).
 
-The following shell script includes all steps, runs single threaded and is finished in less than 20 minutes on a MacBook Pro.
+The following shell script includes all steps, runs single threaded and the OCR part is finished in less than 20 minutes on a MacBook Pro.
 
 ```
 #!/usr/bin/env bash
@@ -20,7 +20,7 @@ curl -O https://opendigi.ub.uni-tuebingen.de/opendigi/$name/manifest
 # Get METS file.
 curl -O https://opendigi.ub.uni-tuebingen.de/opendigi/$name/mets
 
-# Get images.
+# Get images. Be patient, that takes some time (1:30 min with a good connection).
 mkdir -p jpg
 for url in $(tei format --pretty mets|grep default.jpg|perl -pe 's/.*(https.*jpg).*/$1/'); do jpg=$(echo $url|perl -pe 's:^.*/(.*).jp2.*:$1.jpg:'); echo $url; curl --silent -o jpg/$jpg $url; done
 
