@@ -62,7 +62,7 @@ The whole process only takes 12 seconds on a server.
 ```
 MODEL=german_print
 mkdir -p tess_$MODEL
-tei format --pretty mets|grep default.jpg|perl -pe 's/.*(https.*jpg).*/$1/' | /usr/bin/time -p parallel --keep-order tesseract {} tess_$MODEL/'{= $_ =~ s,.*/([^/]*).jp2.*,$1, =}' -l ubma/$MODEL alto txt 2>&1 | tee tess_$MODEL/ocr.log
+tei format --pretty mets | grep default.jpg | perl -pe 's/.*(https.*jpg).*/$1/' | /usr/bin/time -p parallel --keep-order tesseract {} tess_$MODEL/'{= $_ =~ s,.*/([^/]*).jp2.*,$1, =}' -l ubma/$MODEL alto txt 2>&1 | tee tess_$MODEL/ocr.log
 ```
 
 ### Comparision of OCR results
