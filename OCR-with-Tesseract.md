@@ -29,7 +29,7 @@ MODEL=german_print
 mkdir -p tess_$MODEL
 (
 cd jpg
-for jpg in *.jpg; do echo $jpg && ~/src/github/tesseract-ocr/tesseract/bin/ndebug/clang/tesseract $jpg ../tess_$MODEL/${jpg/.jpg/} -l ubma/$MODEL alto txt; done 2>&1|tee ../tess_$MODEL/ocr.log
+for jpg in *.jpg; do echo $jpg && tesseract $jpg ../tess_$MODEL/${jpg/.jpg/} -l ubma/$MODEL alto txt; done 2>&1|tee ../tess_$MODEL/ocr.log
 )
 
 # Create TEI file from ALTO files.
