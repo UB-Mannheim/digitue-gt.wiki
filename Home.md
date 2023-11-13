@@ -9,7 +9,7 @@ In addition, selected prints of other [OpenDigi collections](http://idb.ub.uni-t
 Open tasks / issues:
 * ~Not all image filenames use the pattern `*_nnnn.jp2` or `*_nnnnn.jp2` with `nnnn` or `nnnnnn` being the page number (4 or 5 digits with leading 0). Some add a `a`, `b` and maybe other characters after the page number. Those cases which occur in 6 books and 227 journal issues are currently not handled, so OCR is missing for such pages.~ Fixed.
 * ~Text recognition for journals of DigiTheo still unfinished.~ Finished 2022-08-28.
-* Integrate ALTO results into environment at UB Tübingen and show the OCR at http://idb.ub.uni-tuebingen.de/digitue/.
+* Integrate ALTO results into environment at UB Tübingen and show the OCR at https://opendigi.ub.uni-tuebingen.de/digitue/.
  
 ## Preparing the environment for text recognition
 
