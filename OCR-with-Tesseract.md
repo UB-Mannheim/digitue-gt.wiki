@@ -1,12 +1,12 @@
 ## OCR with Tesseract
 
-This is a simple and very fast method to create OCR for the [digital collections of Universitätsbibliothek Tübingen](https://opendigi.ub.uni-tuebingen.de/). The processing time for 167 pages like in the example below is less than 20 minutes on a macBook.
+This is a simple and very fast method to create OCR for the [digital collections of Universitätsbibliothek Tübingen](https://opendigi.ub.uni-tuebingen.de/). The processing time for 167 pages like in the example below can be as low as less than 60 seconds on a MacBook Pro.
 
 ### Example for OCR process with Tesseract
 
 Here OCR is created for a German book from 1556, _Wahrhafftig Historia unnd beschreibung einer Landtschafft der Wilden, Nacketen, Grimmigen Menschfresser Leuthen in der Newen welt America gelegen_ (https://opendigi.ub.uni-tuebingen.de/opendigi/FoXXVIII9_qt). It produces ALTO XML files (compatible with DFG viewer) and a TEI file (suitable for [OpenDigi](https://opendigi.ub.uni-tuebingen.de/digitue)).
 
-The following shell script includes all steps:
+The following shell script includes all steps, runs single threaded and is finished in less than 20 minutes on a MacBook Pro.
 
 ```
 #!/usr/bin/env bash
@@ -36,7 +36,18 @@ for jpg in *.jpg; do echo $jpg && tesseract $jpg ../tess_$MODEL/${jpg/.jpg/} -l 
 tei alto2tei --manifest=https://opendigi.ub.uni-tuebingen.de/opendigi/$name/manifest tess_$MODEL/*.xml > $name.tei
 ```
 
-Instead of `german_print`, other models like for example [`GT4HistOCR`](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/GT4HistOCR/tessdata_fast/) or [`frak2021`](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/frak2021/tessdata_fast/) can be used.
+That example uses the latest model `german_print`, but older models like for example [`GT4HistOCR`](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/GT4HistOCR/tessdata_fast/) or [`frak2021`](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/frak2021/tessdata_fast/) can be used, too.
+
+Instead of running single threaded, all available CPU cores can be used. This reduces the time for the OCR to less than a minute on a MacBook Pro:
+
+```
+MODEL=german_print
+mkdir -p tess_$MODEL
+(
+cd jpg
+ls *.jpg | /usr/bin/time -p parallel --keep-order tesseract {} ../tess_$MODEL/{.} -l ubma/$MODEL alto txt 2>&1 | tee ../tess_$MODEL/ocr.log
+)
+```
 
 ### Comparision of OCR results
 
